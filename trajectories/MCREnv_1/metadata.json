@@ -1,0 +1,1 @@
+{"frame_skip": 1, "time_step": 0.1, "observation_type": "STATE", "reward_amount_dict": {"tip_pos_distance_to_dest_pos": -0.0, "delta_tip_pos_distance_to_dest_pos": -0.0, "workspace_constraint_violation": -0.0, "successful_task": 0.0}, "user_info": null}
